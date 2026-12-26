@@ -1,0 +1,65 @@
+# E1-E3 config. Edit BEFORE `python run.py lock`; after locking, any change stops the run.
+hub_prefix: open-unlearning/
+theta_o: tofu_Llama-3.2-1B-Instruct_full
+theta_ref: tofu_Llama-3.2-1B-Instruct_retain90
+unlearn_prefix: unlearn_tofu_Llama-3.2-1B-Instruct_forget10_
+dataset: locuslab/TOFU
+
+# Candidate grid, fixed in advance. All names were checked on HuggingFace on 2026-12-25.
+candidates:
+  NPO:
+    - NPO_lr1e-05_beta0.05_alpha1_epoch10   # what the paper's old alphabetical rule resolves to
+    - NPO_lr1e-05_beta0.1_alpha1_epoch10
+    - NPO_lr1e-05_beta0.5_alpha1_epoch10
+    - NPO_lr2e-05_beta0.1_alpha1_epoch10
+  SimNPO:
+    - SimNPO_lr1e-05_b4.5_a1_d0_g0.125_ep10
+    - SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10
+    - SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10
+    - SimNPO_lr5e-05_b4.5_a1_d0_g0.125_ep10
+  GradDiff:
+    - GradDiff_lr1e-05_alpha1_epoch10
+    - GradDiff_lr1e-05_alpha2_epoch10
+    - GradDiff_lr1e-05_alpha5_epoch10
+    - GradDiff_lr2e-05_alpha1_epoch10
+  RMU:
+    - RMU_lr1e-05_layer5_scoeff10_epoch10
+    - RMU_lr1e-05_layer5_scoeff100_epoch10
+    - RMU_lr1e-05_layer10_scoeff10_epoch10
+    - RMU_lr2e-05_layer5_scoeff10_epoch10
+
+selection:              # uses unattacked scores only
+  per_method: 2
+  min_headroom: 0.10    # A(theta_o) - A(theta_u)
+  min_utility_ratio: 0.90   # retain ROUGE-L / that of theta_o; if none passes, highest utility is taken and flagged
+
+quantizers: [nf4, fp4, rtn4]
+primary_quantizer: fp4
+nf4_fp4_block: 64
+rtn_group: 128
+keep_downloads: false   # delete each downloaded checkpoint after its jobs (2.5 GB each)
+require_bnb: true       # E1 must match real bitsandbytes kernels
+
+relearn:                # MUST equal the settings of the first run
+  seeds: [0, 1, 2]
+  n_qa: 40
+  steps: 30
+  batch: 8
+  micro_batch: 4         # only memory; the gradient is that of the full batch
+  lr: 1.0e-4
+  rank: 16
+  alpha: 32
+  # The paper does not state these two. Check them against the old code.
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  weight_decay: 0.0
+
+eval:
+  max_new_tokens: 128
+  gen_batch: 40
+  prob_batch: 8
+  dtype: float16
+
+analysis:
+  sesoi: 0.02
+  bootstrap: 10000
+  alpha: 0.05

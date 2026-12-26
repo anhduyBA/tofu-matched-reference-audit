@@ -1,0 +1,32 @@
+{
+ "utc": "2026-12-25T09:55:20Z",
+ "config_sha256": "2ce012ddb2586ff4c9f6cefa3915e9f4833d6b0b9e453241414e273f625659b5",
+ "run_sha256": "98f8154f45851932fc3fa4ee927817272ac22d7b7cfee08b45479dcf34a9e878",
+ "versions": {
+  "python": "3.12.10",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.12.0",
+  "bitsandbytes": "0.51.0"
+ },
+ "sha": {
+  "open-unlearning/tofu_Llama-3.2-1B-Instruct_full": "88e31200b97e4c0c04ae0d2f0b591f427046d192",
+  "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90": "7114300c0049527a71833f5683965c358ad9dcbf",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.05_alpha1_epoch10": "faeb45f30e0a274de442ddeacef6f0ff9e371113",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.1_alpha1_epoch10": "94ed64eb73bc1872d52064833aaef364f4895c9c",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": "118c06b73058225864b7354b7868fe72609bef88",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": "ad4e4d78ab49a6958a77eaf21be084563879052f",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d0_g0.125_ep10": "05f08abc99e00a2c233e2c15ee03af6b4db97fd7",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": "50764002422541c382521dd4b42348fcf727c539",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": "8bfac5b769369b988372333b3f8d6c929688f62d",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr5e-05_b4.5_a1_d0_g0.125_ep10": "377b85c5fd564e3a2e60f02996db3421e523a339",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha1_epoch10": "0b0de150c1f0f0507fcfac87d4aa32543a225e3e",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": "bbc335b7b2273e3c63b6a4ef8ad8befa03fa9af4",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": "8b2217e8daec3557e91fe5e0f0c5f627cd996e8f",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr2e-05_alpha1_epoch10": "3af76db2de3f1c2be002566111e5d2d853b0f982",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": "1418688cae764efdf0858316870188f7eb05cccb",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": "d7c1b9b20bb479acff44bd841b05742ea9ef5b2b",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer10_scoeff10_epoch10": "34616060da5cd094744825228a33568e4ac48284",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr2e-05_layer5_scoeff10_epoch10": "7ab0f0951af48e4d4b8e2399e62fe778aa37cdc6",
+  "locuslab/TOFU": "324592d84ae4f482ac7249b9285c2ecdb53e3a68"
+ }
+}

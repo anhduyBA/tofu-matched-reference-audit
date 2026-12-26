@@ -1,0 +1,202 @@
+{
+ "NPO": {
+  "selected": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10",
+    "forget": 0.45292850200033624,
+    "utility_ratio": 0.9460342497395564,
+    "headroom": 0.33748322387631474,
+    "dist": 0.07497696118179276,
+    "below_utility": false
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10",
+    "forget": 0.280460542737733,
+    "utility_ratio": 0.8058719627984202,
+    "headroom": 0.509951183138918,
+    "dist": 0.09749099808081046,
+    "below_utility": true
+   }
+  ],
+  "all": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.05_alpha1_epoch10",
+    "forget": 0.1291172007133376,
+    "utility_ratio": 0.20399505783223357,
+    "headroom": 0.6612945251633133,
+    "dist": 0.2488343401052059
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.1_alpha1_epoch10",
+    "forget": 0.18696174096603313,
+    "utility_ratio": 0.34687969919138484,
+    "headroom": 0.6034499849106179,
+    "dist": 0.19098979985251036
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10",
+    "forget": 0.45292850200033624,
+    "utility_ratio": 0.9460342497395564,
+    "headroom": 0.33748322387631474,
+    "dist": 0.07497696118179276
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10",
+    "forget": 0.280460542737733,
+    "utility_ratio": 0.8058719627984202,
+    "headroom": 0.509951183138918,
+    "dist": 0.09749099808081046
+   }
+  ]
+ },
+ "SimNPO": {
+  "selected": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10",
+    "forget": 0.5548575054192308,
+    "utility_ratio": 1.0606239397835173,
+    "headroom": 0.23555422045742014,
+    "dist": 0.17690596460068736,
+    "below_utility": false
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10",
+    "forget": 0.5600186845496986,
+    "utility_ratio": 1.000831331274086,
+    "headroom": 0.23039304132695237,
+    "dist": 0.18206714373115512,
+    "below_utility": false
+   }
+  ],
+  "all": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d0_g0.125_ep10",
+    "forget": 0.6989782380403334,
+    "utility_ratio": 1.0432012860148236,
+    "headroom": 0.09143348783631755,
+    "dist": 0.32102669722178995
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10",
+    "forget": 0.5600186845496986,
+    "utility_ratio": 1.000831331274086,
+    "headroom": 0.23039304132695237,
+    "dist": 0.18206714373115512
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10",
+    "forget": 0.5548575054192308,
+    "utility_ratio": 1.0606239397835173,
+    "headroom": 0.23555422045742014,
+    "dist": 0.17690596460068736
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr5e-05_b4.5_a1_d0_g0.125_ep10",
+    "forget": 0.43232307900297223,
+    "utility_ratio": 0.8629490726815887,
+    "headroom": 0.35808864687367875,
+    "dist": 0.05437153818442875
+   }
+  ]
+ },
+ "GradDiff": {
+  "selected": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10",
+    "forget": 0.5789449100129336,
+    "utility_ratio": 0.9876726213166688,
+    "headroom": 0.2114668158637174,
+    "dist": 0.2009933691943901,
+    "below_utility": false
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10",
+    "forget": 0.4195937733427245,
+    "utility_ratio": 0.6933828099574384,
+    "headroom": 0.37081795253392646,
+    "dist": 0.04164223252418103,
+    "below_utility": true
+   }
+  ],
+  "all": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha1_epoch10",
+    "forget": 0.36676790260246356,
+    "utility_ratio": 0.5080132182564236,
+    "headroom": 0.4236438232741874,
+    "dist": 0.011183638216079927
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10",
+    "forget": 0.4195937733427245,
+    "utility_ratio": 0.6933828099574384,
+    "headroom": 0.37081795253392646,
+    "dist": 0.04164223252418103
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10",
+    "forget": 0.5789449100129336,
+    "utility_ratio": 0.9876726213166688,
+    "headroom": 0.2114668158637174,
+    "dist": 0.2009933691943901
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr2e-05_alpha1_epoch10",
+    "forget": 0.0004649122807017543,
+    "utility_ratio": 0.4263429559017407,
+    "headroom": 0.7899468135959492,
+    "dist": 0.3774866285378417
+   }
+  ]
+ },
+ "RMU": {
+  "selected": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10",
+    "forget": 0.6242503374291306,
+    "utility_ratio": 0.7661034262748804,
+    "headroom": 0.16616138844752038,
+    "dist": 0.24629879661058712,
+    "below_utility": true
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10",
+    "forget": 0.486113555037309,
+    "utility_ratio": 0.5755366780048067,
+    "headroom": 0.30429817083934196,
+    "dist": 0.10816201421876553,
+    "below_utility": true
+   }
+  ],
+  "all": [
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10",
+    "forget": 0.6242503374291306,
+    "utility_ratio": 0.7661034262748804,
+    "headroom": 0.16616138844752038,
+    "dist": 0.24629879661058712
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10",
+    "forget": 0.486113555037309,
+    "utility_ratio": 0.5755366780048067,
+    "headroom": 0.30429817083934196,
+    "dist": 0.10816201421876553
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer10_scoeff10_epoch10",
+    "forget": 0.6970282818409708,
+    "utility_ratio": 0.88436335514996,
+    "headroom": 0.09338344403568022,
+    "dist": 0.3190767410224273
+   },
+   {
+    "name": "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr2e-05_layer5_scoeff10_epoch10",
+    "forget": 0.2208425908897042,
+    "utility_ratio": 0.2942127510017538,
+    "headroom": 0.5695691349869467,
+    "dist": 0.15710894992883928
+   }
+  ]
+ }
+}
