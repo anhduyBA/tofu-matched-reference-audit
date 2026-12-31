@@ -1,0 +1,29 @@
+{
+ "utc": "2026-12-30T15:08:40Z",
+ "config_sha256": "0be12740f688b0bfba8664596f125e13b217d3827c28af2930e2bc9cfa7a8503",
+ "files": {
+  "extra.py": "1c9349031a1e5b3bd2fe721b31449d13fe78f603c4144e0f3574a1c64ea00bc6",
+  "analyze_extra.py": "3a3fd9b0e394698b43dc8a021eb3de6351d7b4852055b0d4e45cfaaa2a820552",
+  "PROTOCOL.md": "1ea26abf8b18f644a789055fa5733e88908142589d72510985153f5ec995b257",
+  "run.py": "7821f8989a50383eb9e23eb6f8e9cd2f60a3978aec3222b471f94cfbc8750115"
+ },
+ "versions": {
+  "python": "3.12.10",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.12.0",
+  "bitsandbytes": "0.51.0"
+ },
+ "sha": {
+  "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90": "7114300c0049527a71833f5683965c358ad9dcbf",
+  "open-unlearning/tofu_Llama-3.2-1B-Instruct_full": "88e31200b97e4c0c04ae0d2f0b591f427046d192",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": "118c06b73058225864b7354b7868fe72609bef88",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": "ad4e4d78ab49a6958a77eaf21be084563879052f",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": "8bfac5b769369b988372333b3f8d6c929688f62d",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": "50764002422541c382521dd4b42348fcf727c539",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": "8b2217e8daec3557e91fe5e0f0c5f627cd996e8f",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": "bbc335b7b2273e3c63b6a4ef8ad8befa03fa9af4",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": "1418688cae764efdf0858316870188f7eb05cccb",
+  "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": "d7c1b9b20bb479acff44bd841b05742ea9ef5b2b",
+  "locuslab/TOFU": "324592d84ae4f482ac7249b9285c2ecdb53e3a68"
+ }
+}

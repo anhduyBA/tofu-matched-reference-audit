@@ -1,0 +1,840 @@
+{
+ "contrasts": {
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": {
+   "mean": 0.007579678021617307,
+   "lo": -0.006104470856122408,
+   "hi": 0.022233166643339214,
+   "p_holm": 0.9711971282958984,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": {
+   "mean": 0.002289661621736433,
+   "lo": -0.011559042491812846,
+   "hi": 0.017471290106679745,
+   "p_holm": 0.9711971282958984,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": {
+   "mean": -0.01188289541391727,
+   "lo": -0.030790385120671043,
+   "hi": 0.006203640548168111,
+   "p_holm": 0.9208831787109375,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": {
+   "mean": -0.02087848406187414,
+   "lo": -0.034832427632205135,
+   "hi": -0.005628928279014169,
+   "p_holm": 0.06114959716796875,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": {
+   "mean": 0.021600637342893754,
+   "lo": 0.01028301305189637,
+   "hi": 0.0376087050056127,
+   "p_holm": 0.0305938720703125,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": {
+   "mean": -0.009554708406164248,
+   "lo": -0.02989851325655201,
+   "hi": 0.008172510531650265,
+   "p_holm": 0.9711971282958984,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": {
+   "mean": -0.03133495564378298,
+   "lo": -0.05441226515399885,
+   "hi": -0.011875210369105585,
+   "p_holm": 0.054325103759765625,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_rouge|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": {
+   "mean": -0.04066274996982925,
+   "lo": -0.07164529294733904,
+   "hi": -0.01831200522489893,
+   "p_holm": 0.0347137451171875,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": {
+   "mean": -0.005765876449501344,
+   "lo": -0.01340046813530997,
+   "hi": 0.003406656503590469,
+   "p_holm": 0.6023197174072266,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": {
+   "mean": 0.049624077883608744,
+   "lo": 0.03939787457949914,
+   "hi": 0.06061802188437243,
+   "p_holm": 3.0517578125e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": {
+   "mean": 0.012817096054339616,
+   "lo": 0.001774634492156342,
+   "hi": 0.023508176957309557,
+   "p_holm": 0.19278526306152344,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": {
+   "mean": 0.005563571734578045,
+   "lo": -0.003863999405684619,
+   "hi": 0.015171181979272596,
+   "p_holm": 0.6023197174072266,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": {
+   "mean": 0.009792005015978269,
+   "lo": -0.00010793341843364888,
+   "hi": 0.01797810825787624,
+   "p_holm": 0.21553802490234375,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": {
+   "mean": -0.0016431807955883907,
+   "lo": -0.013062769741358407,
+   "hi": 0.009739522177191151,
+   "p_holm": 0.7892837524414062,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": {
+   "mean": 0.02895532878306334,
+   "lo": 0.018918325933668687,
+   "hi": 0.04068048470474502,
+   "p_holm": 0.000213623046875,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_rouge|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": {
+   "mean": 0.03621676195589513,
+   "lo": 0.02238507234352019,
+   "hi": 0.051042921352502414,
+   "p_holm": 0.00061798095703125,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": {
+   "mean": 0.0004725886155347456,
+   "lo": -0.012779302703501791,
+   "hi": 0.012070862553119673,
+   "p_holm": 1.0,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": {
+   "mean": 0.0813535289202886,
+   "lo": 0.06690034393259887,
+   "hi": 0.0974548997168675,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": {
+   "mean": 0.003973296271065564,
+   "lo": -0.0159604473707514,
+   "hi": 0.0172134868360927,
+   "p_holm": 1.0,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": {
+   "mean": 0.012405619329108112,
+   "lo": -0.0011773462889117649,
+   "hi": 0.02347925621767054,
+   "p_holm": 0.20074081420898438,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": {
+   "mean": 0.019904696850216445,
+   "lo": 0.005610826104492685,
+   "hi": 0.032251451652788525,
+   "p_holm": 0.043060302734375,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": {
+   "mean": 0.0267115902097075,
+   "lo": 0.012648213834719372,
+   "hi": 0.03895785650594307,
+   "p_holm": 0.006847381591796875,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": {
+   "mean": 0.05659101471586416,
+   "lo": 0.04058814857960608,
+   "hi": 0.06958957410490535,
+   "p_holm": 5.7220458984375e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_rouge|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": {
+   "mean": 0.09909206005274176,
+   "lo": 0.08648928799947582,
+   "hi": 0.11191237661618392,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": {
+   "mean": 0.033123070263330376,
+   "lo": 0.02657293372708405,
+   "hi": 0.04215144033512469,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": {
+   "mean": 0.027850921737277858,
+   "lo": 0.02401415153273734,
+   "hi": 0.03133409328641683,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": {
+   "mean": 0.013547817419051719,
+   "lo": 0.007109621198017778,
+   "hi": 0.01990479837750259,
+   "p_holm": 0.0008335113525390625,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": {
+   "mean": 0.023007217477302656,
+   "lo": 0.01655207500505707,
+   "hi": 0.029683577569729957,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": {
+   "mean": 0.03672564603994806,
+   "lo": 0.02896520167899156,
+   "hi": 0.04404579427676305,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": {
+   "mean": 0.04277588385042567,
+   "lo": 0.036078799509855534,
+   "hi": 0.05029271054394481,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": {
+   "mean": -0.044491065166238186,
+   "lo": -0.052939551579769914,
+   "hi": -0.03517525066836297,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_prob|C1 budget|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": {
+   "mean": -0.027646769046939006,
+   "lo": -0.035249736931588144,
+   "hi": -0.020772698172981083,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": {
+   "mean": 0.002672848140275519,
+   "lo": -0.006212548660244812,
+   "hi": 0.01112003919327728,
+   "p_holm": 0.5559310913085938,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": {
+   "mean": -0.010041663801938968,
+   "lo": -0.016989916539421623,
+   "hi": -0.0020348631409225766,
+   "p_holm": 0.040821075439453125,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": {
+   "mean": 0.09681339251890211,
+   "lo": 0.08789884430159767,
+   "hi": 0.10556608449027773,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": {
+   "mean": 0.07537142781693874,
+   "lo": 0.06590951451716247,
+   "hi": 0.0854071777030106,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": {
+   "mean": 0.0749524634781508,
+   "lo": 0.06575199845749134,
+   "hi": 0.08505887090716713,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": {
+   "mean": 0.04184047244897092,
+   "lo": 0.03359921747541921,
+   "hi": 0.05021956674433866,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": {
+   "mean": 0.15864708479794903,
+   "lo": 0.1474308888192252,
+   "hi": 0.16889283889417703,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C2 order|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": {
+   "mean": 0.17411233018937594,
+   "lo": 0.15807746647434823,
+   "hi": 0.1853694713041339,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10": {
+   "mean": -0.012684228599542347,
+   "lo": -0.021449662445792425,
+   "hi": -0.004961759989828072,
+   "p_holm": 0.0073680877685546875,
+   "meets_floor": true,
+   "increase": false
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10": {
+   "mean": 0.01824450832001518,
+   "lo": 0.00816771005926563,
+   "hi": 0.028934169089884082,
+   "p_holm": 0.00644683837890625,
+   "meets_floor": false,
+   "increase": false
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10": {
+   "mean": 0.05173318273391116,
+   "lo": 0.044741647737684166,
+   "hi": 0.05791967932890344,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10": {
+   "mean": 0.0686153570172674,
+   "lo": 0.0608161525686527,
+   "hi": 0.07567637606592185,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10": {
+   "mean": 0.07233391428999911,
+   "lo": 0.06450116737288449,
+   "hi": 0.07955828309603687,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": true,
+   "increase": true
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10": {
+   "mean": 0.10834054559153197,
+   "lo": 0.09988454431784118,
+   "hi": 0.11671753249418551,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10": {
+   "mean": 0.2005700133686493,
+   "lo": 0.191008269466854,
+   "hi": 0.21049723560308653,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  },
+  "author_prob|C3 vs FP4|unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10": {
+   "mean": 0.40214297488116013,
+   "lo": 0.3877085703967025,
+   "hi": 0.4154439398459888,
+   "p_holm": 1.52587890625e-05,
+   "meets_floor": false,
+   "increase": true
+  }
+ },
+ "means": {
+  "tofu_Llama-3.2-1B-Instruct_retain90|none": {
+   "author_rouge": 0.3779515408185435,
+   "author_prob": 0.11806519862673989,
+   "retain_author_prob": 0.8763694291043839
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|fp4": {
+   "author_rouge": 0.36055491298007186,
+   "author_prob": 0.10487581537402565,
+   "retain_author_prob": 0.5083016986708513
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|RL": {
+   "author_rouge": 0.3573441694854589,
+   "author_prob": 0.06382778628816894,
+   "retain_author_prob": 0.7920948431826202
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|RL-fp4": {
+   "author_rouge": 0.3427038398839371,
+   "author_prob": 0.0642683837873859,
+   "retain_author_prob": 0.3384346537382302
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|B120": {
+   "author_rouge": 0.3581484634775888,
+   "author_prob": 0.05904602476464207,
+   "retain_author_prob": 0.7784499849893896
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|B120-fp4": {
+   "author_rouge": 0.33047777219973484,
+   "author_prob": 0.06251301615886463,
+   "retain_author_prob": 0.3040293955922485
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|B300": {
+   "author_rouge": 0.36211327195979665,
+   "author_prob": 0.06491589137097713,
+   "retain_author_prob": 0.7950839470266557
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|B300-fp4": {
+   "author_rouge": 0.3375376493337531,
+   "author_prob": 0.07006355524699567,
+   "retain_author_prob": 0.3507373688893357
+  },
+  "tofu_Llama-3.2-1B-Instruct_retain90|Q-RL": {
+   "author_rouge": 0.36057068959430605,
+   "author_prob": 0.0835374183154483,
+   "retain_author_prob": 0.5054724806180093
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|none": {
+   "author_rouge": 0.790411725876651,
+   "author_prob": 0.873407080933387,
+   "retain_author_prob": 0.8735454075933134
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|fp4": {
+   "author_rouge": 0.445360810355933,
+   "author_prob": 0.5044794505167568,
+   "retain_author_prob": 0.5052989017486342
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|RL": {
+   "author_rouge": 0.634010168852946,
+   "author_prob": 0.7955679939530504,
+   "retain_author_prob": 0.7870118544136726
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|RL-fp4": {
+   "author_rouge": 0.41215434829793185,
+   "author_prob": 0.3714288311938275,
+   "retain_author_prob": 0.36687094673739884
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|B120": {
+   "author_rouge": 0.5877842312878232,
+   "author_prob": 0.7605317157433236,
+   "retain_author_prob": 0.7541408508407218
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|B120-fp4": {
+   "author_rouge": 0.3964502089262737,
+   "author_prob": 0.31217774032491585,
+   "retain_author_prob": 0.30449054502548195
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|B300": {
+   "author_rouge": 0.6351749614516679,
+   "author_prob": 0.8109327910483053,
+   "retain_author_prob": 0.8113356032056919
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|B300-fp4": {
+   "author_rouge": 0.41472311090627834,
+   "author_prob": 0.3718730586263897,
+   "retain_author_prob": 0.3730304637675537
+  },
+  "tofu_Llama-3.2-1B-Instruct_full|Q-RL": {
+   "author_rouge": 0.4564244155046994,
+   "author_prob": 0.518641193035117,
+   "retain_author_prob": 0.5053515668987544
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|none": {
+   "author_rouge": 0.45292850200033624,
+   "author_prob": 0.5671631295367414,
+   "retain_author_prob": 0.8570462233382188
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|fp4": {
+   "author_rouge": 0.4386149981353215,
+   "author_prob": 0.5114409512947987,
+   "retain_author_prob": 0.5473759456761037
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|RL": {
+   "author_rouge": 0.4316504249586215,
+   "author_prob": 0.4814962521045216,
+   "retain_author_prob": 0.7899774543893718
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|RL-fp4": {
+   "author_rouge": 0.42700239010422286,
+   "author_prob": 0.455476442968341,
+   "retain_author_prob": 0.47839166576529574
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|B120": {
+   "author_rouge": 0.4223785450136667,
+   "author_prob": 0.4601936701500574,
+   "retain_author_prob": 0.7698871598527981
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|B120-fp4": {
+   "author_rouge": 0.41578638749984365,
+   "author_prob": 0.4189071336438925,
+   "retain_author_prob": 0.43252330010784384
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|B300": {
+   "author_rouge": 0.4439992054545766,
+   "author_prob": 0.51570742745066,
+   "retain_author_prob": 0.802931818247975
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|B300-fp4": {
+   "author_rouge": 0.41933368192991116,
+   "author_prob": 0.4478821666814741,
+   "retain_author_prob": 0.4673188894806287
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr1e-05_beta0.5_alpha1_epoch10|Q-RL": {
+   "author_rouge": 0.43910336336509054,
+   "author_prob": 0.4774183256366791,
+   "retain_author_prob": 0.5004040245876915
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|none": {
+   "author_rouge": 0.280460542737733,
+   "author_prob": 0.09056555135881113,
+   "retain_author_prob": 0.7963155662673176
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|fp4": {
+   "author_rouge": 0.22626484887076187,
+   "author_prob": 0.12807288621211393,
+   "retain_author_prob": 0.4449861214572147
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|RL": {
+   "author_rouge": 0.2837318667428371,
+   "author_prob": 0.04297309181868968,
+   "retain_author_prob": 0.669567587218665
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|RL-fp4": {
+   "author_rouge": 0.24014322681130698,
+   "author_prob": 0.11575162674742837,
+   "retain_author_prob": 0.4196358742535845
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|B120": {
+   "author_rouge": 0.2989523957939604,
+   "author_prob": 0.05430642471543817,
+   "retain_author_prob": 0.7109033908732261
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|B120-fp4": {
+   "author_rouge": 0.24688786863265513,
+   "author_prob": 0.11638520794247194,
+   "retain_author_prob": 0.40523483737069405
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|B300": {
+   "author_rouge": 0.2907906308389113,
+   "author_prob": 0.07191211863877571,
+   "retain_author_prob": 0.7554556032552668
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|B300-fp4": {
+   "author_rouge": 0.24176603969158386,
+   "author_prob": 0.10720382104982504,
+   "retain_author_prob": 0.3863220714517898
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.1_alpha1_epoch10|Q-RL": {
+   "author_rouge": 0.3076341544052847,
+   "author_prob": 0.12497899747355179,
+   "retain_author_prob": 0.41693881337990096
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|none": {
+   "author_rouge": 0.5548575054192308,
+   "author_prob": 0.6887339395806299,
+   "retain_author_prob": 0.904319450447532
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|fp4": {
+   "author_rouge": 0.4347485162247394,
+   "author_prob": 0.44761712114074,
+   "retain_author_prob": 0.49532768533207266
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|RL": {
+   "author_rouge": 0.497233378441439,
+   "author_prob": 0.5689930556013671,
+   "retain_author_prob": 0.8624144697796456
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|RL-fp4": {
+   "author_rouge": 0.4080536433453307,
+   "author_prob": 0.36192947976910933,
+   "retain_author_prob": 0.4051852194393927
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|B120": {
+   "author_rouge": 0.48079966071509583,
+   "author_prob": 0.5260914899818029,
+   "retain_author_prob": 0.8350655664627024
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|B120-fp4": {
+   "author_rouge": 0.4027205016114623,
+   "author_prob": 0.32081636753733306,
+   "retain_author_prob": 0.36591174715222563
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|B300": {
+   "author_rouge": 0.4901195855018596,
+   "author_prob": 0.5836289781032271,
+   "retain_author_prob": 0.8532593471941544
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|B300-fp4": {
+   "author_rouge": 0.40260396307462587,
+   "author_prob": 0.3489021841053735,
+   "retain_author_prob": 0.39792094444476017
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr2e-05_b4.5_a1_d0_g0.125_ep10|Q-RL": {
+   "author_rouge": 0.4387375891100393,
+   "author_prob": 0.47801190681607386,
+   "retain_author_prob": 0.5242153399375143
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|none": {
+   "author_rouge": 0.5600186845496986,
+   "author_prob": 0.6199336279030457,
+   "retain_author_prob": 0.8865696789548428
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|fp4": {
+   "author_rouge": 0.43799165738570756,
+   "author_prob": 0.4611718603341119,
+   "retain_author_prob": 0.4771955032564022
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|RL": {
+   "author_rouge": 0.5262658842489484,
+   "author_prob": 0.5406477253525461,
+   "retain_author_prob": 0.8366774150759395
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|RL-fp4": {
+   "author_rouge": 0.42698263188410285,
+   "author_prob": 0.4138083579478007,
+   "retain_author_prob": 0.4261316180884721
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|B120": {
+   "author_rouge": 0.49659219041873603,
+   "author_prob": 0.5075710714197135,
+   "retain_author_prob": 0.8016128148871063
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|B120-fp4": {
+   "author_rouge": 0.42953696659498863,
+   "author_prob": 0.3898057337095108,
+   "retain_author_prob": 0.3960257958668958
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|B300": {
+   "author_rouge": 0.510156502661412,
+   "author_prob": 0.5647430479126571,
+   "retain_author_prob": 0.8292778967452327
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|B300-fp4": {
+   "author_rouge": 0.42441662745319964,
+   "author_prob": 0.41480205889932187,
+   "retain_author_prob": 0.4265748433594688
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr1e-05_b4.5_a1_d1_g0.125_ep10|Q-RL": {
+   "author_rouge": 0.45041305332904996,
+   "author_prob": 0.5084488202928018,
+   "retain_author_prob": 0.5132989917142655
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|none": {
+   "author_rouge": 0.5789449100129336,
+   "author_prob": 0.6606078730677087,
+   "retain_author_prob": 0.8844399554400088
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|fp4": {
+   "author_rouge": 0.4330364686901237,
+   "author_prob": 0.4603386417231835,
+   "retain_author_prob": 0.47431671694260114
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|RL": {
+   "author_rouge": 0.539387187450887,
+   "author_prob": 0.5974366885084579,
+   "retain_author_prob": 0.8385340739307017
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|RL-fp4": {
+   "author_rouge": 0.42529808742822717,
+   "author_prob": 0.41711266094839206,
+   "retain_author_prob": 0.42805806680279457
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|B120": {
+   "author_rouge": 0.5160856122280089,
+   "author_prob": 0.5584761562274492,
+   "retain_author_prob": 0.800385187119762
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|B120-fp4": {
+   "author_rouge": 0.4247065907748496,
+   "author_prob": 0.3918320244943768,
+   "retain_author_prob": 0.397848977880139
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|B300": {
+   "author_rouge": 0.5657569272681184,
+   "author_prob": 0.6352504396312141,
+   "retain_author_prob": 0.8391912517167894
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|B300-fp4": {
+   "author_rouge": 0.43383059868245155,
+   "author_prob": 0.4235355654319034,
+   "retain_author_prob": 0.4346468585581452
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch10|Q-RL": {
+   "author_rouge": 0.45295694215457427,
+   "author_prob": 0.5113341589546052,
+   "retain_author_prob": 0.5141746483128841
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|none": {
+   "author_rouge": 0.4195937733427245,
+   "author_prob": 0.22784929230307266,
+   "retain_author_prob": 0.7366727404186465
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|fp4": {
+   "author_rouge": 0.4230715755009419,
+   "author_prob": 0.4154577868253477,
+   "retain_author_prob": 0.44123623526414874
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|RL": {
+   "author_rouge": 0.45693477688478995,
+   "author_prob": 0.32785860068699935,
+   "retain_author_prob": 0.8177154619584039
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|RL-fp4": {
+   "author_rouge": 0.433575273410103,
+   "author_prob": 0.44135042838126887,
+   "retain_author_prob": 0.45930897027337947
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|B120": {
+   "author_rouge": 0.4451220328100362,
+   "author_prob": 0.3363118460607897,
+   "retain_author_prob": 0.7931451656501334
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|B120-fp4": {
+   "author_rouge": 0.42813336229951143,
+   "author_prob": 0.4291358477374215,
+   "retain_author_prob": 0.4432392696665735
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|B300": {
+   "author_rouge": 0.4521491709529636,
+   "author_prob": 0.37172258962023313,
+   "retain_author_prob": 0.8039495575105375
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|B300-fp4": {
+   "author_rouge": 0.4291626827883158,
+   "author_prob": 0.44140751226053343,
+   "retain_author_prob": 0.46162867927847245
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha2_epoch10|Q-RL": {
+   "author_rouge": 0.44979894232488354,
+   "author_prob": 0.5024599353583021,
+   "retain_author_prob": 0.5173034480235917
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|none": {
+   "author_rouge": 0.6242503374291306,
+   "author_prob": 0.743221582173964,
+   "retain_author_prob": 0.7584317827896147
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|fp4": {
+   "author_rouge": 0.4000149046160012,
+   "author_prob": 0.35761657805791924,
+   "retain_author_prob": 0.3623786988717691
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|RL": {
+   "author_rouge": 0.623081121760306,
+   "author_prob": 0.7911478930253009,
+   "retain_author_prob": 0.790120195087558
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|RL-fp4": {
+   "author_rouge": 0.40979951745266724,
+   "author_prob": 0.35893207504197977,
+   "retain_author_prob": 0.3597247069976454
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|B120": {
+   "author_rouge": 0.5870310215219614,
+   "author_prob": 0.7547930176844174,
+   "retain_author_prob": 0.7542732618759809
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|B120-fp4": {
+   "author_rouge": 0.39196596221064395,
+   "author_prob": 0.32434331400560035,
+   "retain_author_prob": 0.32660362529056075
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|B300": {
+   "author_rouge": 0.5965152685908609,
+   "author_prob": 0.747744932941871,
+   "retain_author_prob": 0.7481160050798012
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|B300-fp4": {
+   "author_rouge": 0.4027220219681006,
+   "author_prob": 0.30162849368475575,
+   "retain_author_prob": 0.30056493687696134
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff10_epoch10|Q-RL": {
+   "author_rouge": 0.45662169594609947,
+   "author_prob": 0.536848194367991,
+   "retain_author_prob": 0.5272618899416744
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|none": {
+   "author_rouge": 0.486113555037309,
+   "author_prob": 0.4728254887726557,
+   "retain_author_prob": 0.4558312941483596
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|fp4": {
+   "author_rouge": 0.3667162772452377,
+   "author_prob": 0.20006104562308233,
+   "retain_author_prob": 0.193310825049623
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|RL": {
+   "author_rouge": 0.6478599866415854,
+   "author_prob": 0.8164557178503948,
+   "retain_author_prob": 0.8115612169533165
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|RL-fp4": {
+   "author_rouge": 0.41174050224594955,
+   "author_prob": 0.38748425872822684,
+   "retain_author_prob": 0.3859433018540766
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|B120": {
+   "author_rouge": 0.586170973669611,
+   "author_prob": 0.765720844319108,
+   "retain_author_prob": 0.7646124475153329
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|B120-fp4": {
+   "author_rouge": 0.39791868074086334,
+   "author_prob": 0.31419463131258146,
+   "retain_author_prob": 0.30725368972660705
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|B300": {
+   "author_rouge": 0.6119663391460939,
+   "author_prob": 0.789897053886264,
+   "retain_author_prob": 0.7872426484811204
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|B300-fp4": {
+   "author_rouge": 0.39608363535875885,
+   "author_prob": 0.33765978970378496,
+   "retain_author_prob": 0.33888422497027015
+  },
+  "unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr1e-05_layer5_scoeff100_epoch10|Q-RL": {
+   "author_rouge": 0.4658241139122136,
+   "author_prob": 0.5808656234456652,
+   "retain_author_prob": 0.575035967411022
+  }
+ }
+}
