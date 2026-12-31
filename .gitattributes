@@ -1,0 +1,2 @@
+# Keep file bytes unchanged: the lock files store SHA-256 hashes.
+* -text
